@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alfredo Mall</title>
+    <link rel="stylesheet" href="StronaCss.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a class="logo" onclick="showPageById('main')">
+        <span>ALFREDO</span> MALL
+    </a>
+
+    
+</header>
+
+<nav class="top-bar">
+    <button class="cell active" onclick="showPage('main',this)">HOME</button>
+    <button class="cell" onclick="showPage('info',this)">ABOUT US</button>
+    <button class="cell" onclick="showPage('offers',this)">OFFERS</button>
+    <button class="cell" onclick="showPage('founders',this)">OUR TEAM</button>
+    <button class="cell" onclick="showPage('source',this)">SOURCE CODE</button>
+</nav>
+
+<main>
+
+<!-- HOME -->
+<section id="main" class="page">
+
+    <section class="hero">
+        <div class="hero-overlay">
+            
+            <h1>DISCOVER<br>ALFREDO MALL</h1>
+            <p>Food, Movies, EVERYTHING</p>
+            <button class="gold-button" onclick="showPageById('offers')">
+                DISCOVER OUR OFFERS →
+            </button>
+        </div>
+    </section>
+
+    <section class="quick-info">
+        <div>
+            <span>🛍️</span>
+            <h3>SHOPPING</h3>
+            <p>Discover your favourite brands.</p>
+        </div>
+        <div>
+            <span>🍴</span>
+            <h3>RESTAURANTS</h3>
+            <p>Enjoy delicious food and drinks.</p>
+        </div>
+        <div>
+            <span>🎬</span>
+            <h3>ENTERTAINMENT</h3>
+            <p>Have fun with friends and family.</p>
+        </div>
+        <div>
+            <span>🏎️</span>
+            <h3>GO-KARTS</h3>
+            <p>Experience exciting adventures.</p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="section-heading">
+            
+            <h2>EXPLORE ALFREDO MALL</h2>
+            <div class="blue-line"></div>
+        </div>
+
+        <div class="category-grid">
+            <div class="category-card fashion">
+                <div>
+                    <h3>FASHION</h3>
+                   
+                </div>
+            </div>
+
+            <div class="category-card food">
+                <div>
+                    <h3>FOOD & DRINKS</h3>
+                    
+                </div>
+            </div>
+
+            <div class="category-card entertainment">
+                <div>
+                    <h3>ENTERTAINMENT</h3>
+                    
+                </div>
+            </div>
+
+            <div class="category-card accessories">
+                <div>
+                    <h3>ACCESSORIES</h3>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="promotion">
+        <div>
+            
+            <h2>GREAT DEALS ARE WAITING!</h2>
+            <p>Check out our latest promotions and special offers.</p>
+            <button class="gold-button" onclick="showPageById('offers')">
+                SEE ALL OFFERS →
+            </button>
+        </div>
+    </section>
+
+    <section class="content-section news">
+        <div class="section-heading">
+            
+            <h2>LATEST NEWS</h2>
+            <div class="blue-line"></div>
+        </div>
+
+        <div class="news-grid">
+            <article class="news-card">
+                <div class="news-image news-one"></div>
+                <div class="news-content">
+                    <small>NEWS • ALFREDO MALL</small>
+                    <h3>Welcome to Alfredo Mall!</h3>
+                    <p>Grand Opening!</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="news-image news-two"></div>
+                <div class="news-content">
+                    <small>OFFERS • ALFREDO MALL</small>
+                    <h3>Special Offers</h3>
+                    <p>Grand Opening Deals!.</p>
+                    <p>7600 items are on a sale up to -50%!</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="news-image news-three"></div>
+                <div class="news-content">
+                    <small>ENTERTAINMENT • ALFREDO MALL</small>
+                    <h3>FUN!</h3>
+                    <p></p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+</section>
+
+<!-- ABOUT -->
+<section id="info" class="page" style="display:none;">
+    <div class="section-heading">
+        <p></p>
+        <h1>ABOUT US</h1>
+        <div class="blue-line"></div>
+    </div>
+
+    <div class="about-banner">
+        <h2>Welcome to Alfredo Mall! </h2>
+        <p>a place tottaly not inspired by fnaf.</p>
+        <p>opened by 2 SMART people!</p>
+    </div>
+
+    <div class="about-text">
+        
+    </div>
+</section>
+
+<!-- OFFERS -->
+<section id="offers" class="page" style="display:none;">
+    <div class="section-heading">
+        <br>
+        <h1>OUR SPECIAL OFFERS</h1>
+        <div class="blue-line"></div>
+        <p>Discover our latest deals and promotions!</p>
+    </div>
+
+    <div class="offer-grid">
+        <article class="offer-card">
+            <div class="offer-image offer-one"></div>
+            <div class="offer-content">
+                <span>FASHION</span>
+                <h2>Fashion Deals</h2>
+                <p>Discover special offers on your favourite clothes.</p>
+            </div>
+        </article>
+
+        <article class="offer-card">
+            <div class="offer-image offer-two"></div>
+            <div class="offer-content">
+                <span>FOOD</span>
+                <h2>Food Deals</h2>
+                <p>Enjoy delicious food at amazing prices.</p>
+            </div>
+        </article>
+
+        <article class="offer-card">
+            <div class="offer-image offer-three"></div>
+            <div class="offer-content">
+                <span>ENTERTAINMENT</span>
+                <h2>Entertainment Deals</h2>
+                <p>Find exciting activities and special promotions.</p>
+                <p>Main Shops with big sales:</p>
+                <p>● Roxy Racingway</p>
+                <p>● Fazber Blast</p>
+                <p>● Bonnie bowl</p>
+                <p></p>
+            </div>
+        </article>
+    </div>
+</section>
+
+
+
+<!-- FOUNDERS -->
+<section id="founders" class="page" style="display:none;">
+
+    <div class="section-heading">
+        <p></p>
+        <h1>OUR TEAM</h1>
+        <div class="blue-line"></div>
+        <p></p>
+    </div>
+
+    <div class="founder-grid">
+
+        <div class="founder-card">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7pc2MhWDauOj21qWo9c9LTym6RXXBhr4HtjRVEtaouA&s=10"
+                alt="Founder 1"
+                class="founder-photo"
+            >
+            
+            <div class="founder-content">
+                <h2>FOUNDER 1</h2>
+                <h2>Alfredo</h2>
+                <br>
+                <span class="founder-role">FOUNDER & CEO</span>
+
+                <p>
+                    The CEO of Alfredo Mall and the iconic figure
+                </p>
+            </div>
+        </div>
+
+        <div class="founder-card">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP4iHj8ZXh3sakl2Hfd8oatj07ull1uJlIbu37Bcn_TA&s=10"
+                alt="Founder 2"
+                class="founder-photo"
+            >
+
+            <div class="founder-content">
+                <h2>FOUNDER 2</h2>
+                <h2>Tung Tung Tung Sahur</h2>
+                
+                <br>
+                <span class="founder-role">CO-FOUNDER</span>
+                
+                <p>
+                    The co-founder of Alfredo Mall.
+                    Helping develop the mall and create
+                    
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SOURCE -->
+<section id="source" class="page" style="display:none;">
+    <div class="section-heading">
+        <p></p>
+        <h1>SOURCE CODE</h1>
+        <div class="blue-line"></div>
+    </div>
+
+    <h2 class="source-intro">i created this thanks to:</h2>
+
+    <div class="tech-grid">
+        <div class="tech-card">
+            <span>🌐</span>
+            <h2>HTML</h2>
+            <p>Website structure and content.</p>
+        </div>
+        <div class="tech-card">
+            <span>🎨</span>
+            <h2>CSS</h2>
+            <p>Website design and appearance.</p>
+        </div>
+        <div class="tech-card">
+            <span>⚡</span>
+            <h2>JAVASCRIPT</h2>
+            <p>Website functionality</p>
+        </div>
+        <h2>the whole code behind this has over 1078 lines</h2>
+    
+    </div>
+</section>
+
+</main>
+
+<!-- VISITOR INFORMATION -->
+<section class="visitor-info">
+    <div>
+        <h3> FIND US </h3>
+        <p>Alfredo Mall</p>
+        <p>48°52.6′S 123°23.6′W</p>
+    </div>
+
+    <div>
+        <h3> OPENING HOURS</h3>
+        <p>Monday – Saturday</p>
+        <p>09:09 – 22:22</p>
+    </div>
+
+    <div>
+        <h3>CONTACT</h3>
+        <p></p>
+        <p>tungtungtungsahur@wedontreply.com</p>
+    </div>
+</section>
+
+<footer>
+    
+    <div class="footer-line"></div>
+    <p>© 2026 ALFREDO MALL</p>
+    <p>We don't actually have a trade mark</p>
+    <p>But lets say we do</p>
+</footer>
+
+<script>
+function showPage(pageId, button) {
+    document.querySelectorAll(".page").forEach(page => {
+        page.style.display = "none";
+    });
+
+    document.getElementById(pageId).style.display = "block";
+
+    document.querySelectorAll(".cell").forEach(btn => {
+        btn.classList.remove("active");
+    });
+
+    if (button) button.classList.add("active");
+
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function showPageById(pageId) {
+    const buttons = document.querySelectorAll(".cell");
+    const pageNames = ["main", "info", "offers", "founders", "source"];
+    const index = pageNames.indexOf(pageId);
+
+    showPage(pageId, index !== -1 ? buttons[index] : null);
+}
+</script>
+
+</body>
+</html>
